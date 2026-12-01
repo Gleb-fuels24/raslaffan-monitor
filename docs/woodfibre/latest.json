@@ -1,5 +1,5 @@
 {
- "built": "2026-11-26 10:51 UTC",
+ "built": "2026-12-01 08:24 UTC",
  "progress": {
   "ok": true,
   "passes": [
@@ -29,6 +29,14 @@
    }
   ],
   "rejected": [
+   {
+    "date": "2026-11-30",
+    "cloud": 95.3
+   },
+   {
+    "date": "2026-11-28",
+    "cloud": 70.5
+   },
    {
     "date": "2026-11-25",
     "cloud": 98.7
@@ -307,15 +315,7 @@
    },
    {
     "date": "2026-05-14",
-    "cloud": 79.3
-   },
-   {
-    "date": "2026-05-12",
-    "cloud": 45.5
-   },
-   {
-    "date": "2026-05-11",
-    "cloud": 17.2
+    "cloud": 83.2
    }
   ],
   "missing": [],
@@ -324,77 +324,78 @@
     "name": "TERRACE",
     "label": "Main terrace — former mill platform",
     "series": [
-     66.0,
-     69.3,
-     65.0,
-     61.3,
-     62.1,
-     56.6
+     54.8,
+     56.3,
+     53.3,
+     47.2,
+     51.8,
+     52.4
     ],
-    "new_px": 1929,
-    "area_m2": 192900,
-    "delta": -9.4
+    "new_px": 2339,
+    "area_m2": 8864,
+    "delta": -2.4
    },
    {
     "name": "EAST",
     "label": "East arm — wharf and laydown",
     "series": [
-     41.0,
-     33.8,
-     33.3,
-     33.6,
-     31.8,
-     28.6
+     25.4,
+     26.4,
+     22.2,
+     19.8,
+     24.8,
+     24.7
     ],
-    "new_px": 355,
-    "area_m2": 35500,
-    "delta": -12.4
+    "new_px": 378,
+    "area_m2": 1432,
+    "delta": -0.7
    },
    {
     "name": "SOUTH",
     "label": "South yard",
     "series": [
-     70.8,
-     73.8,
-     75.5,
-     65.8,
-     71.0,
-     68.8
+     67.2,
+     70.5,
+     71.8,
+     61.7,
+     67.6,
+     70.3
     ],
-    "new_px": 1065,
-    "area_m2": 106500,
-    "delta": -2.0
+    "new_px": 1281,
+    "area_m2": 4855,
+    "delta": 3.1
    },
    {
     "name": "SHORE",
     "label": "South-west shore and dock",
     "series": [
-     66.8,
-     65.5,
-     68.2,
-     63.5,
-     62.8,
-     57.8
+     62.2,
+     59.2,
+     59.6,
+     52.7,
+     55.8,
+     53.2
     ],
-    "new_px": 234,
-    "area_m2": 23400,
+    "new_px": 345,
+    "area_m2": 1307,
     "delta": -9.0
    }
   ],
-  "total_new_m2": 358300,
-  "gallery": "data\\reports\\wf_passes.png",
-  "progress_image": "data\\reports\\wf_progress.png",
+  "total_new_m2": 16458,
+  "warnings": [],
+  "gallery": "C:\\Users\\Gleb\\Desktop\\raslaffan\\woodfibre\\woodfibre\\data\\reports\\wf_passes.png",
+  "progress_image": "C:\\Users\\Gleb\\Desktop\\raslaffan\\woodfibre\\woodfibre\\data\\reports\\wf_progress.png",
   "first": "2026-07-21",
   "last": "2026-10-11"
  },
  "radar": {
   "ok": true,
   "latest": {
-   "date": "2026-11-15",
+   "date": "2026-11-27",
    "orbit": "descending"
   },
   "pair": {
-   "date": "2026-11-03",
+   "date": "2026-11-15",
    "orbit": "descending"
   },
   "no_pair_reason": null,
@@ -402,60 +403,60 @@
    {
     "name": "TERRACE",
     "label": "Main terrace — former mill platform",
-    "vv_db": -2.4,
-    "bright_pct": 62.3,
-    "change_db": 0.9,
-    "new_bright_m2": 777000
+    "vv_db": -3.3,
+    "bright_pct": 54.0,
+    "change_db": -0.9,
+    "new_bright_m2": 13325
    },
    {
     "name": "EAST",
     "label": "East arm — wharf and laydown",
-    "vv_db": -6.0,
-    "bright_pct": 38.4,
-    "change_db": 1.2,
-    "new_bright_m2": 119400
+    "vv_db": -6.2,
+    "bright_pct": 30.1,
+    "change_db": -0.2,
+    "new_bright_m2": 1864
    },
    {
     "name": "SOUTH",
     "label": "South yard",
-    "vv_db": -3.4,
-    "bright_pct": 55.8,
-    "change_db": 1.2,
-    "new_bright_m2": 507100
+    "vv_db": -3.7,
+    "bright_pct": 52.3,
+    "change_db": -0.3,
+    "new_bright_m2": 7974
    },
    {
     "name": "SHORE",
     "label": "South-west shore and dock",
-    "vv_db": -5.5,
-    "bright_pct": 35.0,
-    "change_db": 0.7,
-    "new_bright_m2": 129800
+    "vv_db": -4.4,
+    "bright_pct": 46.1,
+    "change_db": 1.1,
+    "new_bright_m2": 7724
    },
    {
     "name": "BERTH",
     "label": "Water off the east arm",
-    "vv_db": -13.3,
-    "bright_pct": 16.9,
-    "change_db": 0.1,
-    "new_bright_m2": 164200
+    "vv_db": -15.9,
+    "bright_pct": 11.9,
+    "change_db": -2.6,
+    "new_bright_m2": 2577
    },
    {
     "name": "BOOMS",
     "label": "Booms and barge water",
-    "vv_db": -15.5,
-    "bright_pct": 10.3,
-    "change_db": -0.3,
-    "new_bright_m2": 137800
+    "vv_db": -17.5,
+    "bright_pct": 13.3,
+    "change_db": -2.0,
+    "new_bright_m2": 6458
    },
    {
     "name": "SOUTHW",
     "label": "Southern approach",
-    "vv_db": -13.5,
-    "bright_pct": 21.7,
-    "change_db": 3.4,
-    "new_bright_m2": 352100
+    "vv_db": -16.8,
+    "bright_pct": 18.7,
+    "change_db": -3.3,
+    "new_bright_m2": 4980
    }
   ],
-  "image": "data\\reports\\wf_radar.png"
+  "image": "C:\\Users\\Gleb\\Desktop\\raslaffan\\woodfibre\\woodfibre\\data\\reports\\wf_radar.png"
  }
 }

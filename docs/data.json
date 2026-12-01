@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-11-24 09:11 UTC",
+  "generated_utc": "2026-11-30 12:35 UTC",
   "period": {
-    "from": "2026-11-21",
-    "to": "2026-11-21"
+    "from": "2026-11-24",
+    "to": "2026-11-24"
   },
   "complex": {
     "verdict": "FLARING_NO_EXPORT",
@@ -11,8 +11,8 @@
     "note": "heat present, no LNG loadings. Possible causes: product going to storage, commissioning or pre-maintenance purge flaring, or exports blocked",
     "signals": {
       "thermal": true,
-      "hot_trains": 5,
-      "frp_sum": 4342.5,
+      "hot_trains": 6,
+      "frp_sum": 4910.3,
       "lng_loadings": null,
       "liquid_loadings": null,
       "sulphur_loadings": null,
@@ -21,24 +21,20 @@
       "export_pct_of_norm": null,
       "lng_alongside_img": 0,
       "liquid_alongside_img": 0,
-      "drycargo_alongside_img": 2,
+      "drycargo_alongside_img": 1,
       "berths_unchecked": 0,
-      "yards_filling": [
-        "Laydown yard"
-      ],
-      "yards_clearing": [
-        "Pearl GTL"
-      ]
+      "yards_filling": [],
+      "yards_clearing": []
     },
     "caveats": [
       "No AIS for the period — the verdict rests on imagery alone",
-      "Vessel at a dry cargo berth (QUAY-E, QUAY-NE) and the laydown area is filling (Laydown yard) — together that reads as equipment arriving."
+      "Vessel at a dry cargo berth (QUAY-E), direction unknown. The image shows a hull at the quay, not which way the cargo moves: it may be modules arriving, sulphur loading out, or demolition debris leaving. AIS or a filling laydown yard is what settles it."
     ]
   },
   "capacity": {
-    "producing_mtpa": 64.0,
-    "down_mtpa": 12.8,
-    "utilisation_pct": 83.3
+    "producing_mtpa": 76.8,
+    "down_mtpa": 0,
+    "utilisation_pct": 100.0
   },
   "trains": [
     {
@@ -46,15 +42,15 @@
       "venture": "West (unverified)",
       "mtpa": 12.8,
       "known_status": "",
-      "status": "REBUILDING",
-      "confidence": "low",
+      "status": "PRODUCING",
+      "confidence": "medium",
       "evidence": [
-        "62% of the area changed, no burn signature"
+        "hot SWIR pixels: 160"
       ],
-      "hot_pixels": 0,
-      "dnbr": 0.029,
-      "changed": 0.619,
-      "snapshot_date": "2026-11-21"
+      "hot_pixels": 160,
+      "dnbr": -0.371,
+      "changed": 0.92,
+      "snapshot_date": "2026-11-24"
     },
     {
       "name": "P-N1",
@@ -62,14 +58,15 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence": [
-        "VIIRS thermal hits: 48"
+        "hot SWIR pixels: 227",
+        "VIIRS thermal hits: 46"
       ],
-      "hot_pixels": 0,
-      "dnbr": 0.016,
-      "changed": 0.154,
-      "snapshot_date": "2026-11-21"
+      "hot_pixels": 227,
+      "dnbr": -0.202,
+      "changed": 0.924,
+      "snapshot_date": "2026-11-24"
     },
     {
       "name": "P-N2",
@@ -79,13 +76,13 @@
       "status": "PRODUCING",
       "confidence": "high",
       "evidence": [
-        "hot SWIR pixels: 746",
-        "VIIRS thermal hits: 63"
+        "hot SWIR pixels: 606",
+        "VIIRS thermal hits: 65"
       ],
-      "hot_pixels": 746,
-      "dnbr": 0.003,
-      "changed": 0.125,
-      "snapshot_date": "2026-11-21"
+      "hot_pixels": 606,
+      "dnbr": -0.034,
+      "changed": 0.442,
+      "snapshot_date": "2026-11-24"
     },
     {
       "name": "P-M1",
@@ -95,13 +92,13 @@
       "status": "PRODUCING",
       "confidence": "high",
       "evidence": [
-        "hot SWIR pixels: 125",
-        "VIIRS thermal hits: 101"
+        "hot SWIR pixels: 174",
+        "VIIRS thermal hits: 104"
       ],
-      "hot_pixels": 125,
-      "dnbr": 0.007,
-      "changed": 0.133,
-      "snapshot_date": "2026-11-21"
+      "hot_pixels": 174,
+      "dnbr": -0.026,
+      "changed": 0.662,
+      "snapshot_date": "2026-11-24"
     },
     {
       "name": "P-S1",
@@ -109,15 +106,14 @@
       "mtpa": 12.8,
       "known_status": "",
       "status": "PRODUCING",
-      "confidence": "high",
+      "confidence": "medium",
       "evidence": [
-        "hot SWIR pixels: 483",
-        "VIIRS thermal hits: 72"
+        "VIIRS thermal hits: 77"
       ],
-      "hot_pixels": 483,
-      "dnbr": 0.006,
-      "changed": 0.147,
-      "snapshot_date": "2026-11-21"
+      "hot_pixels": 0,
+      "dnbr": -0.177,
+      "changed": 0.942,
+      "snapshot_date": "2026-11-24"
     },
     {
       "name": "P-S2",
@@ -127,13 +123,13 @@
       "status": "PRODUCING",
       "confidence": "high",
       "evidence": [
-        "hot SWIR pixels: 1073",
+        "hot SWIR pixels: 485",
         "VIIRS thermal hits: 97"
       ],
-      "hot_pixels": 1073,
-      "dnbr": 0.002,
-      "changed": 0.133,
-      "snapshot_date": "2026-11-21"
+      "hot_pixels": 485,
+      "dnbr": -0.117,
+      "changed": 0.891,
+      "snapshot_date": "2026-11-24"
     }
   ],
   "berths": [
@@ -141,17 +137,17 @@
       "berth": "JET-1",
       "kind": "lng",
       "venture": "North mole",
-      "vessel_px": 20,
-      "vessel_frac": 0.0,
+      "vessel_px": 34,
+      "vessel_frac": 0.001,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
       "hull_m": 0,
       "hull_lengths_m": [],
       "motion_found": 0,
-      "motion_blind_below_kmh": 17.9,
+      "motion_blind_below_kmh": null,
       "vessels": [],
       "vessel_count": 0,
       "under_way_count": 0,
@@ -162,10 +158,10 @@
       "berth": "JET-2",
       "kind": "lng",
       "venture": "North mole",
-      "vessel_px": 21,
+      "vessel_px": 22,
       "vessel_frac": 0.0,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
@@ -183,17 +179,17 @@
       "berth": "JET-3",
       "kind": "lng",
       "venture": "North mole",
-      "vessel_px": 14,
+      "vessel_px": 11,
       "vessel_frac": 0.0,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
       "hull_m": 0,
       "hull_lengths_m": [],
       "motion_found": 0,
-      "motion_blind_below_kmh": 17.9,
+      "motion_blind_below_kmh": null,
       "vessels": [],
       "vessel_count": 0,
       "under_way_count": 0,
@@ -204,10 +200,10 @@
       "berth": "JET-W",
       "kind": "liquid",
       "venture": "West mole",
-      "vessel_px": 23,
-      "vessel_frac": 0.001,
+      "vessel_px": 46,
+      "vessel_frac": 0.002,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
@@ -225,10 +221,10 @@
       "berth": "BAS-E",
       "kind": "liquid",
       "venture": "Inner basin",
-      "vessel_px": 143,
+      "vessel_px": 153,
       "vessel_frac": 0.004,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
@@ -246,10 +242,10 @@
       "berth": "BAS-S",
       "kind": "liquid",
       "venture": "Inner basin",
-      "vessel_px": 2,
+      "vessel_px": 1,
       "vessel_frac": 0.0,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
@@ -267,17 +263,17 @@
       "berth": "PIER-NE",
       "kind": "liquid",
       "venture": "North-east pier",
-      "vessel_px": 27,
+      "vessel_px": 23,
       "vessel_frac": 0.0,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
       "hull_m": 0,
       "hull_lengths_m": [],
       "motion_found": 0,
-      "motion_blind_below_kmh": 17.9,
+      "motion_blind_below_kmh": null,
       "vessels": [],
       "vessel_count": 0,
       "under_way_count": 0,
@@ -288,17 +284,17 @@
       "berth": "PIER-S",
       "kind": "liquid",
       "venture": "South pier",
-      "vessel_px": 0,
-      "vessel_frac": 0.0,
+      "vessel_px": 123,
+      "vessel_frac": 0.003,
       "occupied": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
       "hull_m": 0,
       "hull_lengths_m": [],
       "motion_found": 0,
-      "motion_blind_below_kmh": 26.5,
+      "motion_blind_below_kmh": null,
       "vessels": [],
       "vessel_count": 0,
       "under_way_count": 0,
@@ -309,10 +305,10 @@
       "berth": "QUAY-E",
       "kind": "drycargo",
       "venture": "construction",
-      "vessel_px": 1428,
-      "vessel_frac": 0.032,
+      "vessel_px": 1307,
+      "vessel_frac": 0.029,
       "occupied": true,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
@@ -321,7 +317,7 @@
         102
       ],
       "motion_found": 0,
-      "motion_blind_below_kmh": 21.1,
+      "motion_blind_below_kmh": null,
       "vessels": [
         {
           "length_m": 102,
@@ -337,29 +333,22 @@
       "berth": "QUAY-NE",
       "kind": "drycargo",
       "venture": "construction",
-      "vessel_px": 85,
-      "vessel_frac": 0.002,
-      "occupied": true,
-      "snapshot_date": "2026-11-21",
+      "vessel_px": 17,
+      "vessel_frac": 0.0,
+      "occupied": false,
+      "snapshot_date": "2026-11-24",
       "baseline_used": true,
       "method": "reference",
       "norm_passes": 0,
-      "hull_m": 111,
-      "hull_lengths_m": [
-        111
-      ],
+      "hull_m": 0,
+      "hull_lengths_m": [],
       "motion_found": 0,
       "motion_blind_below_kmh": null,
-      "vessels": [
-        {
-          "length_m": 111,
-          "area_m2": 1882
-        }
-      ],
-      "vessel_count": 1,
+      "vessels": [],
+      "vessel_count": 0,
       "under_way_count": 0,
       "hull_under_way_m": 0,
-      "vessel_area_m2": 1882
+      "vessel_area_m2": 0
     }
   ],
   "sites": [
@@ -367,10 +356,10 @@
       "site": "Tank farm",
       "note": "tank farm — control site for the algorithm",
       "control": true,
-      "changed": 0.785,
-      "hot_pixels": 0,
+      "changed": 0.855,
+      "hot_pixels": 6,
       "construction_signal": true,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "direction": null,
       "changed_up": 0.46,
       "changed_down": 0.5
@@ -379,61 +368,61 @@
       "site": "Tank farm N",
       "note": "northern tank farm — control site",
       "control": true,
-      "changed": 0.176,
-      "hot_pixels": 131,
+      "changed": 0.168,
+      "hot_pixels": 70,
       "construction_signal": false,
-      "snapshot_date": "2026-11-21",
+      "snapshot_date": "2026-11-24",
       "direction": null,
-      "changed_up": 0.42,
-      "changed_down": 0.55
+      "changed_up": 0.44,
+      "changed_down": 0.52
     },
     {
       "site": "Laydown yard",
       "note": "module laydown yard — direct indicator of construction",
       "control": false,
-      "changed": 0.143,
+      "changed": 0.936,
       "hot_pixels": 0,
-      "construction_signal": false,
-      "snapshot_date": "2026-11-21",
-      "direction": "filling",
-      "changed_up": 0.63,
-      "changed_down": 0.34
+      "construction_signal": true,
+      "snapshot_date": "2026-11-24",
+      "direction": null,
+      "changed_up": 0.53,
+      "changed_down": 0.41
     },
     {
       "site": "Pearl GTL",
       "note": "probably the GTL plant, unverified",
       "control": false,
-      "changed": 0.15,
-      "hot_pixels": 324,
-      "construction_signal": false,
-      "snapshot_date": "2026-11-21",
-      "direction": "clearing",
-      "changed_up": 0.38,
-      "changed_down": 0.58
+      "changed": 0.844,
+      "hot_pixels": 142,
+      "construction_signal": true,
+      "snapshot_date": "2026-11-24",
+      "direction": null,
+      "changed_up": 0.46,
+      "changed_down": 0.51
     },
     {
       "site": "Barzan",
       "note": "mostly open ground on the image — zone unconfirmed",
       "control": false,
-      "changed": 0.15,
-      "hot_pixels": 219,
-      "construction_signal": false,
-      "snapshot_date": "2026-11-21",
+      "changed": 0.931,
+      "hot_pixels": 0,
+      "construction_signal": true,
+      "snapshot_date": "2026-11-24",
       "direction": null,
-      "changed_up": 0.55,
-      "changed_down": 0.39
+      "changed_up": 0.49,
+      "changed_down": 0.44
     },
     {
       "site": "West plants",
       "note": "large built-up area west of the LNG trains, operator not identified",
       "control": false,
-      "changed": 0.156,
-      "hot_pixels": 0,
-      "construction_signal": false,
-      "snapshot_date": "2026-11-21",
+      "changed": 0.811,
+      "hot_pixels": 30,
+      "construction_signal": true,
+      "snapshot_date": "2026-11-24",
       "direction": null,
-      "changed_up": 0.5,
-      "changed_down": 0.48
+      "changed_up": 0.51,
+      "changed_down": 0.46
     }
   ],
   "firms_trend": [
@@ -559,6 +548,30 @@
     ],
     [
       "2026-11-24",
+      114.8
+    ],
+    [
+      "2026-11-25",
+      195.2
+    ],
+    [
+      "2026-11-26",
+      79.4
+    ],
+    [
+      "2026-11-27",
+      45.5
+    ],
+    [
+      "2026-11-28",
+      92.2
+    ],
+    [
+      "2026-11-29",
+      40.7
+    ],
+    [
+      "2026-11-30",
       null
     ]
   ],
@@ -580,40 +593,24 @@
           "ai_direction_clues": []
         },
         {
-          "object": "QUAY-NE",
-          "kind": "berth",
-          "code": "vessel (1882 m2 of bright deck)",
-          "ai": "no vessel",
-          "ai_confidence": "medium",
-          "ai_note": "The jetty arms and trestle are visible, but no hull or superstructure is at the quay; the bright streak at upper left looks more like a wake or glint than a moo",
-          "provider": "claude",
-          "agree": false,
-          "ai_direction": "unknown",
-          "ai_direction_clues": []
-        },
-        {
           "object": "JET-1",
           "kind": "berth",
           "code": "no vessel",
-          "ai": "vessel: unclear, direction unknown",
-          "ai_confidence": "low",
-          "ai_note": "A pale vessel edge is visible only at the right edge of the lower jetty, partly cropped, so its type and berth position are unclear; the upper jetty appears emp",
+          "ai": "no vessel",
+          "ai_confidence": "medium",
+          "ai_note": "The diagonal jetty shows no hull or superstructure alongside it, only small fender or dolphin marks along its edges; a bright object at the lower right lies out",
           "provider": "claude",
-          "agree": false,
+          "agree": true,
           "ai_direction": "unknown",
-          "ai_direction_clues": [
-            "no fixed ship loader or conveyor visible on the quay",
-            "no yellow sulphur stockpiles visible",
-            "no derricks or laid-out modules visible"
-          ]
+          "ai_direction_clues": []
         },
         {
           "object": "JET-2",
           "kind": "berth",
           "code": "no vessel",
           "ai": "no vessel",
-          "ai_confidence": "medium",
-          "ai_note": "Two jetties extend south from a curved breakwater over dark water, with dotted pile or dolphin lines along their sides, but no hull or superstructure is visible",
+          "ai_confidence": "high",
+          "ai_note": "Two jetty arms extend from a curved quay into dark water, with no hull, superstructure, or ship-shaped object visible alongside either arm.",
           "provider": "claude",
           "agree": true,
           "ai_direction": "unknown",
@@ -625,7 +622,7 @@
           "code": "no vessel",
           "ai": "no vessel",
           "ai_confidence": "medium",
-          "ai_note": "The image shows only the bright concrete trestle and two finger piers over dark water, with no ship hull or superstructure visible.",
+          "ai_note": "Only the lit edges of a diagonal jetty and two finger piers over dark water are visible, with no ship hull, superstructure, or cargo equipment.",
           "provider": "claude",
           "agree": true,
           "ai_direction": "unknown",
@@ -635,12 +632,24 @@
           "object": "JET-W",
           "kind": "berth",
           "code": "no vessel",
-          "ai": "no vessel",
+          "ai": "vessel: unclear, direction unknown",
           "ai_confidence": "medium",
-          "ai_note": "The image shows only curved and angled causeway or quay structures over dark water, with no hull, superstructure, or moored vessel visible.",
+          "ai_note": "A white elongated hull sits alongside the jetty's end at bottom centre-right, but at this resolution its type is unclear and no loader, stockpile, or cargo modu",
           "provider": "claude",
-          "agree": true,
+          "agree": false,
           "ai_direction": "unknown",
+          "ai_direction_clues": []
+        },
+        {
+          "object": "BAS-E",
+          "kind": "berth",
+          "code": "no vessel",
+          "ai": "no vessel",
+          "ai_confidence": null,
+          "ai_note": "",
+          "provider": "claude",
+          "agree": null,
+          "ai_direction": null,
           "ai_direction_clues": []
         }
       ],
@@ -649,26 +658,26 @@
         "claude"
       ],
       "agreed": 3,
-      "disputed": 2,
-      "note": "проверено объектов: 6, совпало 3, разошлось 2"
+      "disputed": 1,
+      "note": "проверено объектов: 6, совпало 3, разошлось 1"
     },
-    "index": 4.2,
+    "index": 40.0,
     "level": {
-      "label": "low",
-      "status": "good",
-      "what": "the asset is steady, no new work in sight"
+      "label": "moderate",
+      "status": "warning",
+      "what": "background activity, nothing moving sharply"
     },
     "components": {
       "construction": {
         "label": "Site works",
         "weight": 0.4,
-        "score": 0.0,
+        "score": 100.0,
         "why": "inbound cargo, project cargo, dredgers, changes in the laydown yards"
       },
       "idle": {
         "label": "Idle capacity",
         "weight": 0.25,
-        "score": 16.7,
+        "score": 0.0,
         "why": "share of capacity out of service — the volume of restoration work ahead"
       },
       "press": {
@@ -689,7 +698,7 @@
     "note": "all components available"
   },
   "intel": {
-    "collected": "2026-11-24 09:07 UTC",
+    "collected": "2026-11-30 12:33 UTC",
     "news_count": 0,
     "tone": null,
     "volume": [],
@@ -835,7 +844,7 @@
         ],
         "latest_filing": {
           "form": "8-K",
-          "date": "2026-11-19"
+          "date": "2026-11-24"
         },
         "error": null,
         "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -1436,7 +1445,7 @@
       }
     ],
     "note": "Filings are available only for companies listed in the US. Technip Energies, Saipem, Chiyoda, JGC and others are not covered here. QatarEnergy is state-owned and publishes no full accounts.",
-    "collected": "2026-11-24 09:08 UTC"
+    "collected": "2026-11-30 12:33 UTC"
   },
   "areas": {
     "ras-laffan": {
@@ -1449,20 +1458,25 @@
         51.665,
         25.97
       ],
-      "date": "2026-11-21",
-      "age_days": 3,
-      "cloud": 0.1,
-      "prev_date": "2026-11-14",
-      "newer_cloudy": [],
-      "typical_gap_days": 7,
-      "next_pass_estimate": "2026-11-28",
-      "count": 0,
+      "date": "2026-11-24",
+      "age_days": 6,
+      "cloud": 5.1,
+      "prev_date": "2026-11-21",
+      "newer_cloudy": [
+        {
+          "date": "2026-11-29",
+          "cloud": 35.6
+        }
+      ],
+      "typical_gap_days": 3,
+      "next_pass_estimate": "2026-12-03",
+      "count": 1,
       "large_count": 0,
       "fixed_count": 0,
-      "raw_count": 0,
+      "raw_count": 1,
       "px_size_m": 9.0,
       "reliable_min_len_m": 36,
-      "image": "data\\chips\\area_ras-laffan_2026-11-21_web.jpg",
+      "image": "data\\chips\\area_ras-laffan_2026-11-24_web.jpg",
       "error": null,
       "warning": null
     },
@@ -1476,20 +1490,20 @@
         56.8,
         26.95
       ],
-      "date": "2026-11-23",
-      "age_days": 1,
-      "cloud": 1.1,
-      "prev_date": "2026-11-18",
+      "date": "2026-11-28",
+      "age_days": 2,
+      "cloud": 2.0,
+      "prev_date": "2026-11-23",
       "newer_cloudy": [],
-      "typical_gap_days": 3,
-      "next_pass_estimate": "2026-11-26",
-      "count": 1,
-      "large_count": 1,
+      "typical_gap_days": 5,
+      "next_pass_estimate": "2026-12-03",
+      "count": 10,
+      "large_count": 10,
       "fixed_count": 0,
-      "raw_count": 1,
+      "raw_count": 10,
       "px_size_m": 32.4,
       "reliable_min_len_m": 130,
-      "image": "data\\chips\\area_hormuz_2026-11-23_web.jpg",
+      "image": null,
       "error": null,
       "warning": null
     },
@@ -1503,20 +1517,20 @@
         43.7,
         12.95
       ],
-      "date": "2026-11-20",
-      "age_days": 4,
-      "cloud": 4.6,
-      "prev_date": "2026-11-17",
+      "date": "2026-11-27",
+      "age_days": 3,
+      "cloud": 1.0,
+      "prev_date": "2026-11-20",
       "newer_cloudy": [],
-      "typical_gap_days": 3,
-      "next_pass_estimate": "2026-11-26",
-      "count": 19,
-      "large_count": 19,
+      "typical_gap_days": 5,
+      "next_pass_estimate": "2026-12-03",
+      "count": 34,
+      "large_count": 34,
       "fixed_count": 0,
-      "raw_count": 19,
+      "raw_count": 34,
       "px_size_m": 32.4,
       "reliable_min_len_m": 130,
-      "image": "data\\chips\\area_bab-el-mandeb_2026-11-20_web.jpg",
+      "image": "data\\chips\\area_bab-el-mandeb_2026-11-27_web.jpg",
       "error": null,
       "warning": null
     }
